@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#faf7f1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self' https://us-assets.i.posthog.com; connect-src 'self' https://us.i.posthog.com https://us-assets.i.posthog.com">
   <title>Galería de pintura y acabados | Renova tu hogar</title>
   <meta name="description" content="Galería de trabajos de pintura y acabados de Renova tu hogar en Santiago del Estero.">
   <link rel="canonical" href="https://renovatuhogarsantiago.com/galeria/">
@@ -20,6 +20,8 @@
   <link rel="stylesheet" href="../renova-v6.css">
   <link rel="stylesheet" href="./galeria.css">
   <script defer src="./galeria.js"></script>
+  <link rel="stylesheet" href="../site-analytics.css">
+  <script src="../site-analytics.js" defer></script>
 </head>
 <body class="gallery-page">
   <a class="skip-link" href="#contenido">Ir al contenido</a>
