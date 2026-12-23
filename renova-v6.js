@@ -31,6 +31,7 @@ const directContact = document.querySelector(".contact-direct");
 if (quote && directContact) {
   quote.addEventListener("submit", (event) => {
     event.preventDefault();
+    if (!quote.reportValidity()) return;
     const fields = new FormData(quote);
     const nombre = String(fields.get("nombre") || "").trim();
     const zona = String(fields.get("zona") || "").trim();
@@ -47,6 +48,7 @@ if (quote && directContact) {
       ...(zona ? [`Barrio o localidad: ${zona}`] : []),
       `Trabajo: ${trabajo}`
     ].join("\n"));
+    window.SiteConversions?.formSubmitted(quote, 'whatsapp_handoff');
     window.location.assign(link.href);
   });
   quote.addEventListener("input", (event) => {
